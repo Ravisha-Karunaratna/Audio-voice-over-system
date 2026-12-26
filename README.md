@@ -7,4 +7,4 @@ Team Krypton's EN2091 Analog Electronics project.
 - `enclosure/` — SolidWorks CAD and enclosure files 
 - `hardware/` — Altium PCB files and schematics 
 - `simulations/` — LTspice simulation files 
-- `testing/` — Lab notes, photos, and power/amp verification 
+- `testing/` — Lab notes, photos, and testing
